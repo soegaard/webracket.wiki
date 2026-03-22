@@ -1,11 +1,14 @@
-| Window   method                                | Javascript equivalent                    |
+### Window methods
+
+| WebRacket                                      | Javascript equivalent                    |
 |------------------------------------------------|------------------------------------------|
 | js-window-create-image-bitmap                  | window.createImageBitmap()               |
 | js-window-open                                 | window.open()                            |
 | js-window-post-message                         | window.postMessage()                     |
 | js-event-new                                   | new Event()                              |
 
-| Element   method                               | Javascript equivalent                    |
+### Element methods
+| WebRacket                                      | Javascript equivalent                    |
 |------------------------------------------------|------------------------------------------|
 | js-animate                                     | animate()                                |
 | js-toggle-attribute!                           | toggleAttribute()                        |
@@ -14,8 +17,8 @@
 | js-scroll!, js-scroll-by!, js-scroll-to!       | scroll(), scrollBy(), scrollTo()         |
 | js-scroll-into-view!                           | scrollIntoView()                         |
 
-
-| CanvasRenderingContext2D   method              | Javascript equivalent                    |
+### CanvasRenderingContext2D methods
+| WebRacket                                      | Javascript equivalent                    |
 |------------------------------------------------|------------------------------------------|
 | js-canvas2d-clip                               | clip()                                   |
 | js-canvas2d-fill                               | fill()                                   |
