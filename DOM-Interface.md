@@ -84,8 +84,8 @@
 | js-window-scroll-by               | window.scrollBy              |
 | js-window-scroll-to               | window.scrollTo              |
 | js-window-set-interval            | window.setInterval           |
-| js-window-set-timeout             | window.setTimeout            |
-| js-window-set-timeout/delay       | window.setTimeout      |
+| js-window-set-timeout             | window.setTimeout(code)            |
+| js-window-set-timeout/delay       | window.setTimeout(code, delay)      |
 | js-window-stop                    | window.stop                  |
 | js-window-structured-clone        | window.structuredClone       |
 | js-window-queue-microtask         | window.queueMicrotask        |
