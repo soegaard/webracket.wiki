@@ -22,7 +22,7 @@
 | js-window-frames                  | window.frames                |
 | js-window-length                  | window.length                |
 | js-window-opener                  | window.opener                |
-| js-set-window-opener!             | window.opener = some_Opener        |
+| js-set-window-opener!             | window.opener = window_that_opened_me        |
 | js-window-parent                  | window.parent                |
 | js-window-top                     | window.top                   |
 | js-window-visual-viewport         | window.visualViewport        |
