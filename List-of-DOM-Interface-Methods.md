@@ -1,4 +1,4 @@
-### Window methods
+### Window methods and properties
 | WebRacket                                      | Javascript      |  Notes       |
 |------------------------------------------------|-----------------|--------------|
 | js-window-window                  | window.window                |              |
