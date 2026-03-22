@@ -1,17 +1,17 @@
 ### Window methods
-| WebRacket                                      | Javascript equivalent                    |
+| WebRacket                                      | Javascript                     |
 |------------------------------------------------|------------------------------------------|
 | js-window-create-image-bitmap                  | window.createImageBitmap()               |
 | js-window-open                                 | window.open()                            |
 | js-window-post-message                         | window.postMessage()                     |
 
 ### Event
-| WebRacket                                      | Javascript equivalent                    |
+| WebRacket                                      | Javascript                     |
 |------------------------------------------------|------------------------------------------|
 | js-event-new                                   | new Event()                              |
 
 ### Element methods
-| WebRacket                                      | Javascript equivalent                    |
+| WebRacket                                      | Javascript                     |
 |------------------------------------------------|------------------------------------------|
 | js-animate                                     | animate()                                |
 | js-toggle-attribute!                           | toggleAttribute()                        |
@@ -27,7 +27,7 @@
 | js-scroll-into-view!                           | scrollIntoView()                         |
 
 ### CanvasRenderingContext2D methods
-| WebRacket                                      | Javascript equivalent                    |
+| WebRacket                                      | Javascript                     |
 |------------------------------------------------|------------------------------------------|
 | js-canvas2d-clip                               | clip()                                   |
 | js-canvas2d-fill                               | fill()                                   |
