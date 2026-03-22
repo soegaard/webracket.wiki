@@ -5,9 +5,9 @@
 | js-window-self                    | window.self                  |
 | js-window-document                | window.document              |
 | js-window-name                    | window.name                  |
-| js-set-window-name!               |           |
+| js-set-window-name!               | window.name = "Window name"         |
 | js-window-location                | window.location              |
-| js-set-window-location!           |       |
+| js-set-window-location!           | window.location = "http://example.com"      |
 | js-window-custom-elements         | window.customElements        |
 | js-window-history                 | window.history               |
 | js-window-locationbar             | window.locationbar           |
@@ -17,12 +17,12 @@
 | js-window-statusbar               | window.statusbar             |
 | js-window-toolbar                 | window.toolbar               |
 | js-window-status                  | window.status                |
-| js-set-window-status!             |         |
+| js-set-window-status!             | window.status        |
 | js-window-closed                  | window.closed                |
 | js-window-frames                  | window.frames                |
 | js-window-length                  | window.length                |
 | js-window-opener                  | window.opener                |
-| js-set-window-opener!             |         |
+| js-set-window-opener!             | window.opener = some_Opener        |
 | js-window-parent                  | window.parent                |
 | js-window-top                     | window.top                   |
 | js-window-visual-viewport         | window.visualViewport        |
