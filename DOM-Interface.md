@@ -1,10 +1,13 @@
 ### Window methods
-
 | WebRacket                                      | Javascript equivalent                    |
 |------------------------------------------------|------------------------------------------|
 | js-window-create-image-bitmap                  | window.createImageBitmap()               |
 | js-window-open                                 | window.open()                            |
 | js-window-post-message                         | window.postMessage()                     |
+
+### Event
+| WebRacket                                      | Javascript equivalent                    |
+|------------------------------------------------|------------------------------------------|
 | js-event-new                                   | new Event()                              |
 
 ### Element methods
@@ -12,9 +15,15 @@
 |------------------------------------------------|------------------------------------------|
 | js-animate                                     | animate()                                |
 | js-toggle-attribute!                           | toggleAttribute()                        |
-| js-after!, js-append!, js-before!, js-prepend! | after(), append(), before(),   prepend() |
-| js-replace-children!, js-replace-with!         | replaceChildren(), replaceWith()         |
-| js-scroll!, js-scroll-by!, js-scroll-to!       | scroll(), scrollBy(), scrollTo()         |
+| js-after!                                      | after()                                  |
+| js-append!                                     | append()                                 |
+| js-before!                                     | before()                                 |
+| js-prepend!                                    | prepend()                                |
+| js-replace-children!                           | replaceChildren()                        |
+| js-replace-with!                               | replaceWith()                            |
+| js-scroll!                                     | scroll()                                 |
+| js-scroll-by!                                  | scrollBy()                               |
+| js-scroll-to!                                  | scrollTo()                               |
 | js-scroll-into-view!                           | scrollIntoView()                         |
 
 ### CanvasRenderingContext2D methods
