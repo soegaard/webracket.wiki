@@ -17,7 +17,7 @@
 | js-window-statusbar               | window.statusbar             |
 | js-window-toolbar                 | window.toolbar               |
 | js-window-status                  | window.status                |
-| js-set-window-status!             | window.status        |
+| js-set-window-status!             | window.status = "Window status"       |
 | js-window-closed                  | window.closed                |
 | js-window-frames                  | window.frames                |
 | js-window-length                  | window.length                |
@@ -48,7 +48,7 @@
 | js-window-local-storage           | window.localStorage          |
 | js-window-session-storage         | window.sessionStorage        |
 | js-window-performance             | window.performance           |
-| js-window-indexed-db              | window.indexedDb             |
+| js-window-indexed-db              | window.indexedDB             |
 | js-window-is-secure-context       | window.isSecureContext       |
 | js-window-cross-origin-isolated   | window.crossOriginIsolated   |
 | js-window-caches                  | window.caches                |
